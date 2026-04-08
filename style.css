@@ -1,91 +1,115 @@
 body {
-  margin: 0;
   font-family: Arial, sans-serif;
   background: #f4f6f8;
+  margin: 0;
 }
+
 
 .container {
-  max-width: 800px;
+  max-width: 750px;
   margin: auto;
   padding: 20px;
-  text-align: center;
 }
 
+
 h1 {
-  color: #2c3e50;
+  text-align: center;
+  margin-bottom: 5px;
 }
 
 .tagline {
-  color: #777;
+  text-align: center;
+  color: #666;
   margin-bottom: 20px;
 }
+
 
 .search-box {
   display: flex;
   gap: 10px;
-  justify-content: center;
-  flex-wrap: wrap;
 }
 
-input {
+.search-box input {
+  flex: 1;
   padding: 10px;
-  width: 60%;
-  min-width: 200px;
   border: 1px solid #ccc;
-  border-radius: 5px;
+  border-radius: 6px;
 }
 
-button {
-  padding: 10px 15px;
+.search-box button {
+  padding: 10px 14px;
   border: none;
-  background-color: #3498db;
+  background: #007BFF;
   color: white;
-  border-radius: 5px;
+  border-radius: 6px;
   cursor: pointer;
 }
 
-button:hover {
-  background-color: #2980b9;
+.search-box button:hover {
+  background: #0056b3;
 }
 
-#loading {
+
+.controls {
   margin-top: 15px;
-  font-weight: bold;
-  color: #555;
 }
 
-#result {
-  margin-top: 20px;
-  text-align: left;
+.controls button {
+  margin-right: 8px;
+  padding: 8px 12px;
+  border: none;
+  background: #4CAF50;
+  color: white;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 14px;
 }
+
+.controls button:hover {
+  background: #45a049;
+}
+
 
 .card {
   background: white;
   padding: 15px;
-  border-radius: 10px;
-  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  margin-top: 15px;
+  border-radius: 8px;
+  border: 1px solid #eee;
+  transition: 0.2s;
 }
 
-.card h2 {
-  margin-top: 0;
-  color: #333;
+.card:hover {
+  transform: translateY(-3px);
+}
+
+.card h3 {
+  margin: 0 0 8px 0;
 }
 
 .card p {
-  color: #555;
+  color: #444;
+  font-size: 14px;
+  line-height: 1.4;
+}
+
+
+#loading {
+  margin-top: 10px;
+  font-weight: bold;
+  color: #333;
 }
 
 
 @media (max-width: 600px) {
-  input {
-    width: 100%;
-  }
-
-  button {
-    width: 100%;
-  }
-
   .search-box {
     flex-direction: column;
   }
+
+  .controls {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+  }
 }
+ 

@@ -12,17 +12,20 @@
     <h1>Knowvia</h1>
     <p class="tagline">Search → Understand → Learn</p>
 
+    <!-- Search -->
     <div class="search-box">
-      <input 
-        type="text" 
-        id="searchInput" 
-        placeholder="Search any topic..." 
-      />
+      <input id="searchInput" placeholder="Search any topic..." />
       <button onclick="searchTopic()">Search</button>
     </div>
 
-    <p id="loading"></p>
+    <!-- Controls -->
+    <div class="controls">
+      <button onclick="sortAZ()">Sort A–Z</button>
+      <button onclick="filterShort()">Easy Read</button>
+      <button onclick="resetData()">Reset</button>
+    </div>
 
+    <p id="loading"></p>
     <div id="result"></div>
   </div>
 
