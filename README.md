@@ -1,83 +1,98 @@
-#  Knowvia – From Search to Understanding
+# Knowvia – From Search to Understanding  
 ### *Search Less. Understand More.*
 
 ---
 
 ## What is Knowvia?
 
-**Knowvia** is a smart web app that transforms simple searches into **clear, structured knowledge**.
+Knowvia is a web application that helps users quickly understand any topic by providing **short and clear summaries**.
 
-Instead of browsing multiple confusing links, users get **instant summaries** from a single reliable source — the **Wikipedia API** — along with tools to organize and explore information easily.
-
-No multiple tabs. No distractions.  
-Just **instant summaries + organized results** — all in one place.
+Instead of opening multiple links, users can search once and get **organized results** using data from the Wikipedia API.
 
 ---
 
 ## Why Knowvia?
 
-> Because searching is easy.  
-> **Understanding is not.**
+Because searching is easy, but understanding takes time.
 
 ### Traditional Way
-- Open multiple links  
-- Read scattered content  
+- Open multiple tabs  
+- Read long articles  
 - Get confused  
 
 ### With Knowvia
 - One search  
-- Clean results  
-- Structured learning  
+- Clear summaries  
+- Easy to explore  
 
 ---
 
 ## Features
 
-### Smart Search
-Instantly fetches real-time data using the Wikipedia API
+- **Search Functionality**  
+  Fetches real-time data using the Wikipedia API  
 
-### Clean & Readable Results
-No clutter — only useful summaries
+- **Dynamic Results Display**  
+  Shows results as clean cards  
 
-### Sort (A–Z)
-Organize topics for better navigation
+- **Sorting (A–Z)**  
+  Organize topics alphabetically  
 
-### Filter
-Quickly view short and easy-to-read summaries
+- **Filtering (Easy Read)**  
+  Displays only short summaries  
 
-### Dark Mode
-Comfortable viewing experience
+- **Reset Option**  
+  Restore original results  
 
-### Concept Explorer 
-Discover related topics and explore deeper learning paths
-
-### Debounced Search 
-Optimized performance — fewer API calls, faster experience
-
-### Favorites 
-Save topics using local storage for later access
+- **Responsive Design**  
+  Works on mobile, tablet, and desktop  
 
 ---
 
 ## Tech Stack
 
-- **Frontend:** HTML, CSS, JavaScript  
-- **API Used:** Wikipedia API *(single API integration)*  
-- **Core Logic:** JavaScript ES6+  
-  - Uses Array Higher Order Functions:
-    - `.map()` → display results  
-    - `.filter()` → filter summaries  
-    - `.sort()` → sort topics  
+- HTML  
+- CSS  
+- JavaScript  
+- Wikipedia API  
+
+### JavaScript Concepts Used:
+- `fetch()` for API calls  
+- `Promise.all()` for handling multiple requests  
+- Array Higher Order Functions:
+  - `.map()` → display data  
+  - `.filter()` → filter results  
+  - `.sort()` → sort results  
 
 ---
 
 ## How It Works
 
 1. User enters a topic  
-2. App calls the Wikipedia API  
-3. Data is fetched in real-time  
-4. Results are displayed as cards  
-5. User can filter, sort, and explore  
+2. Application fetches data from Wikipedia API  
+3. Summaries are displayed as cards  
+4. User can sort, filter, or reset results  
+
+---
+
+## Project Status
+
+- Milestone 1: Completed  
+- Milestone 2: Completed  
+- Milestone 3: Completed  
+- Milestone 4: Completed  
+
+---
+
+## Deployment
+
+The project can be run locally by opening the `index.html` file in a browser.
+
+---
+
+## Conclusion
+
+Knowvia simplifies the process of searching and understanding information by providing clean and structured results in one place.
 
 ---
 
